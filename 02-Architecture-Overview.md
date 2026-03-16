@@ -8,7 +8,7 @@
 
 | Layer | Technology |
 |-------|-----------|
-| Runtime | Node 18 |
+| Runtime | Node 22 |
 | Framework | Express.js |
 | Local DB | SQLite (via better-sqlite3) |
 | Prod DB | PostgreSQL |
