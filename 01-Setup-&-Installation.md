@@ -15,9 +15,9 @@ Make sure you have the following installed before starting:
 | Git | Any recent | `git --version` to check |
 | Azure CLI | Latest | Required for cloud access |
 
-### Install Node 18 via nvm
+### Install Node 22 via nvm
 
-We pin to **Node 18** in production and development. Install nvm first if you don't have it:
+We pin to **Node 22** in production and development. Install nvm first if you don't have it:
 
 ```bash
 # Install nvm
