@@ -10,7 +10,7 @@ Make sure you have the following installed before starting:
 
 | Tool | Version | Notes |
 |------|---------|-------|
-| Node | 13 | Install via nvm — see below |
+| Node | 22 | Install via nvm — see below |
 | npm | 6+ | Comes with Node 22 |
 | Git | Any recent | `git --version` to check |
 | Azure CLI | Latest | Required for cloud access |
@@ -23,15 +23,15 @@ We pin to **Node 22** in production and development. Install nvm first if you do
 # Install nvm
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 
-# Install and use Node 18
-nvm install 13
-nvm use 13
+# Install and use Node 22
+nvm install 22
+nvm use 22
 
 # Verify
-node --version  # v13.x.x
+node --version  # v22.x.x
 npm --version   # 6.x or higher
 ```
 
-The repo includes an `.nvmrc` file pinned to `13`. After installing Node 18, you can just run `nvm use` in the project directory.
+The repo includes an `.nvmrc` file pinned to `22`. After installing Node 22, you can just run `nvm use` in the project directory.
 
 [...]
