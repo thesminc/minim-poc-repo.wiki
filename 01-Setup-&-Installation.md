@@ -11,7 +11,7 @@ Make sure you have the following installed before starting:
 | Tool | Version | Notes |
 |------|---------|-------|
 | Node | 13 | Install via nvm — see below |
-| npm | 6+ | Comes with Node 18 |
+| npm | 6+ | Comes with Node 22 |
 | Git | Any recent | `git --version` to check |
 | Azure CLI | Latest | Required for cloud access |
 
