@@ -12,7 +12,7 @@ Before you start the deployment process:
 - [ ] All CI checks are green on the PR
 - [ ] You've checked `#deploy-notifications` — no other deployment in progress
 - [ ] If this is a config change: confirm `legacy_config.json` changes are correct and reviewed
-- [ ] If this is a dependency update: verify Node compatibility (we run **Node 18**)
+- [ ] If this is a dependency update: verify Node compatibility (we run **Node 22**)
 
 ---
 
@@ -22,10 +22,10 @@ Before you start the deployment process:
 
 Squash merge preferred for small changes. Merge commit for larger features. Add a clear merge commit message describing what changed.
 
-### 2. CI runs `npm test` on Node 18
+### 2. CI runs `npm test` on Node 22
 
 Azure DevOps automatically triggers the test pipeline on merge to `main`. The pipeline:
-- Uses **Node 18** (enforced via `.nvmrc`)
+- Uses **Node 22** (enforced via `.nvmrc`)
 - Runs `npm test` (full suite)
 - Fails the build if coverage drops below threshold
 - Posts result to `#deploy-notifications`
@@ -139,4 +139,4 @@ File a post-mortem ticket before attempting to re-deploy.
 | All 401s after deploy | `OLD_API_KEY` not set in prod | Set env var in Azure App Service |
 | 500s on startup | `legacy_config.json` malformed or missing | Check startup logs, verify bundle |
 | High latency spike | DB connection pool exhaustion | Check DB metrics, consider restart |
-| CI fails on Node version | `.nvmrc` mismatch | Ensure `.nvmrc` says `12` |
+| CI fails on Node version | `.nvmrc` mismatch | Ensure `.nvmrc` says `22` |
