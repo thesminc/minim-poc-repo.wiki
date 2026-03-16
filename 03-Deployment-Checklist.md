@@ -12,7 +12,7 @@ Before you start the deployment process:
 - [ ] All CI checks are green on the PR
 - [ ] You've checked `#deploy-notifications` — no other deployment in progress
 - [ ] If this is a config change: confirm `legacy_config.json` changes are correct and reviewed
-- [ ] If this is a dependency update: verify Node compatibility (we run **Node 11**)
+- [ ] If this is a dependency update: verify Node compatibility (we run **Node 18**)
 
 ---
 
@@ -22,10 +22,10 @@ Before you start the deployment process:
 
 Squash merge preferred for small changes. Merge commit for larger features. Add a clear merge commit message describing what changed.
 
-### 2. CI runs `npm test` on Node 11
+### 2. CI runs `npm test` on Node 18
 
 Azure DevOps automatically triggers the test pipeline on merge to `main`. The pipeline:
-- Uses **Node 11** (enforced via `.nvmrc`)
+- Uses **Node 18** (enforced via `.nvmrc`)
 - Runs `npm test` (full suite)
 - Fails the build if coverage drops below threshold
 - Posts result to `#deploy-notifications`
