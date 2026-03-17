@@ -66,11 +66,11 @@ If this returns anything other than 200, **stop and investigate** before proceed
 ```bash
 curl -X POST https://api.internal/api/login \
   -H "Content-Type: application/json" \
-  -H "x-api-key: $OLD_API_KEY" \
+  -H "x-api-key: $API_KEY" \
   -d '{"email": "smoketest@internal", "password": "<from vault>"}'
 ```
 
-Expected: 200 with a `token` field. A 401 here usually means `OLD_API_KEY` is not set correctly in the production environment.
+Expected: 200 with a `token` field. A 401 here usually means `API_KEY` is not set correctly in the production environment.
 
 ### 7. Check `grafana.internal/d/old-dashboard` for error spikes
 
@@ -81,7 +81,7 @@ Open **[grafana.internal/d/old-dashboard](http://grafana.internal/d/old-dashboar
 
 A deployment marker should appear on the dashboard timeline. If the error rate spikes within 5 minutes of deploy, initiate rollback.
 
-### 8. Confirm `OLD_API_KEY` env var is set in production
+### 8. Confirm `API_KEY` env var is set in production
 
 Especially important after environment variable changes or new deployments to fresh environments:
 
@@ -89,7 +89,7 @@ Especially important after environment variable changes or new deployments to fr
 az webapp config appsettings list \
   --name app-minim-prod \
   --resource-group rg-minim-prod \
-  --query "[?name=='OLD_API_KEY']"
+  --query "[?name=='API_KEY']"
 ```
 
 The key should be present. If it's missing, all requests will return 401 immediately.
@@ -111,7 +111,7 @@ Alternatively, check the Azure App Service logs for the config-loaded log line o
 
 - [ ] Post a summary in `#deploy-notifications` with: what was deployed, SHA, any issues observed
 - [ ] If the deployment included a `legacy_config.json` change: update the relevant Confluence page
-- [ ] If `OLD_API_KEY` was rotated: notify all consumer teams and confirm they've updated
+- [ ] If `API_KEY` was rotated: notify all consumer teams and confirm they've updated
 
 ---
 
@@ -136,7 +136,7 @@ File a post-mortem ticket before attempting to re-deploy.
 
 | Symptom | Likely Cause | Fix |
 |---------|-------------|-----|
-| All 401s after deploy | `OLD_API_KEY` not set in prod | Set env var in Azure App Service |
+| All 401s after deploy | `API_KEY` not set in prod | Set env var in Azure App Service |
 | 500s on startup | `legacy_config.json` malformed or missing | Check startup logs, verify bundle |
 | High latency spike | DB connection pool exhaustion | Check DB metrics, consider restart |
 | CI fails on Node version | `.nvmrc` mismatch | Ensure `.nvmrc` says `22` |
