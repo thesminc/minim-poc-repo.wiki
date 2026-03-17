@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/louis.b.barber/Documents/MINIM-minim-poc-repo-wiki log --oneline -10)",
+      "Bash(git -C /Users/louis.b.barber/Documents/MINIM-minim-poc-repo-wiki remote -v)",
+      "Bash(git -C /Users/louis.b.barber/Documents/MINIM-minim-poc-repo-wiki log --oneline -3)",
+      "Bash(git -C /Users/louis.b.barber/Documents/MINIM-minim-poc-repo-wiki status)",
+      "Bash(git -C /Users/louis.b.barber/Documents/MINIM-minim-poc-repo-wiki show c5d502a --stat)",
+      "Bash(git -C /Users/louis.b.barber/Documents/MINIM-minim-poc-repo-wiki show c5d502a)"
+    ]
+  }
+}
