@@ -5,6 +5,7 @@
 ---
 
 ## Prerequisites
+View README.MD file.
 
 Make sure you have the following installed before starting:
 

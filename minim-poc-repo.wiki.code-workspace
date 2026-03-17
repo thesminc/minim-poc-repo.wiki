@@ -4,5 +4,34 @@
 			"path": "."
 		}
 	],
-	"settings": {}
+	"settings": {
+		"workbench.colorCustomizations": {
+			"activityBar.background": "#7c3d4d",
+			"activityBar.foreground": "#ffffff",
+ 			"activityBar.inactiveForeground": "#a2a2a2",
+			"activityBarBadge.background": "#272626",
+			"activityBarBadge.foreground": "#ffffff",
+			"titleBar.activeBackground": "#272626",
+			/*"titleBar.activeBackground": "#272626",
+			"titleBar.activeForeground": "#ffffff",
+			"titleBar.inactiveBackground": "#272626",
+			"titleBar.inactiveForeground": "#272626",
+			"tab.activeBackground": "#161616",
+			"tab.activeForeground": "#ffffff",
+			"tab.inactiveBackground": "#272626",
+			"tab.inactiveForeground": "#ffffff",
+			"editorGroup.border": "#272626",
+			"editorGroupHeader.tabsBackground": "#272626",
+			"editorGroupHeader.tabsBorder": "#272626",
+			"panel.border": "#272626",
+			"sideBar.background": "#272626",
+			"sideBar.foreground": "#272626",
+			"sideBar.border": "#272626",
+			"statusBar.background": "#272626",
+			"statusBar.foreground": "#272626",
+			"statusBar.border": "#272626",
+			"terminal.background": "#161616",
+			"terminal.foreground": "#272626"  */
+		}
+	}
 }
