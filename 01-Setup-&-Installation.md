@@ -5,7 +5,7 @@
 ---
 
 ## Prerequisites
-View README.MD file and other documentation
+View README.MD file and other documentation. eg. Confluence
 
 Make sure you have the following installed before starting:
 
