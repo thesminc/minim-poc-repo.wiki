@@ -8,7 +8,7 @@
 
 | Layer | Technology |
 |-------|-----------|
-| Runtime | Node 18 |
+| Runtime | Node 23 |
 | Framework | Express.js |
 | Local DB | SQLite (via better-sqlite3) |
 | Prod DB | PostgreSQL |
@@ -34,7 +34,7 @@ minim-poc-repo/
 │       └── user.js           # UserManager class
 ├── legacy_config.json        # App configuration
 ├── .env.example              # Environment variable template
-├── .nvmrc                    # Node version pin (18)
+├── .nvmrc                    # Node version pin (23)
 ├── package.json
 └── scripts/
     └── rollback.sh           # Deployment rollback script
