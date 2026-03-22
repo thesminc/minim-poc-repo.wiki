@@ -8,7 +8,7 @@
 
 | Layer | Technology |
 |-------|-----------|
-| Runtime | Node .nvmrc |
+| Runtime | Node (see `.nvmrc`) |
 | Framework | Express.js |
 | Local DB | SQLite (via better-sqlite3) |
 | Prod DB | PostgreSQL |

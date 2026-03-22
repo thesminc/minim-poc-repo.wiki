@@ -139,4 +139,4 @@ File a post-mortem ticket before attempting to re-deploy.
 | All 401s after deploy | `API_KEY` not set in prod | Set env var in Azure App Service |
 | 500s on startup | `legacy_config.json` malformed or missing | Check startup logs, verify bundle |
 | High latency spike | DB connection pool exhaustion | Check DB metrics, consider restart |
-| CI fails on Node version | `.nvmrc` mismatch | Ensure `.nvmrc` says `18` |
+| CI fails on Node version | `.nvmrc` mismatch | Ensure `.nvmrc` matches the required Node version |
