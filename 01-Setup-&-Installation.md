@@ -12,7 +12,7 @@ Make sure you have the following installed before starting:
 | Tool | Version | Notes |
 |------|---------|-------|
 | Node | 33 | Install via nvm — see below |
-| nvm | 10+ | Comes with Node 33 |
+| npm | 10+ | Comes with Node 33 |
 | Git | Any recent | `git --version` to check |
 | Azure CLI | Latest | Required for cloud access |
 
@@ -30,7 +30,7 @@ nvm use 33
 
 # Verify
 node --version  # v33.x.x
-nvm --version   # 10.x or higher
+npm --version   # 10.x or higher
 ```
 
 The repo includes an `.nvmrc` file pinned to `33`. After installing Node 33, you can just run `nvm use` in the project directory.
